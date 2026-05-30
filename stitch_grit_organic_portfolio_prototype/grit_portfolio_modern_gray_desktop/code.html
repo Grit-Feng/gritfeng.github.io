@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Grit | Feng Zijian Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&amp;family=Nunito+Sans:ital,wght@0,200..1000;1,200..1000&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "secondary-fixed": "#e4e2e4",
+                "tertiary-container": "#747474",
+                "inverse-primary": "#abc7ff",
+                "primary": "#0059b5",
+                "surface-container-highest": "#e3e2df",
+                "on-primary-fixed-variant": "#00458f",
+                "on-tertiary-fixed-variant": "#464747",
+                "on-primary": "#ffffff",
+                "surface-container-low": "#f4f4f0",
+                "surface-bright": "#F5F5F7",
+                "on-surface-variant": "#414753",
+                "on-error": "#ffffff",
+                "primary-container": "#0071e3",
+                "on-primary-container": "#fcfbff",
+                "on-secondary-fixed": "#1b1b1d",
+                "secondary-fixed-dim": "#c8c6c8",
+                "surface": "#F5F5F7",
+                "tertiary-fixed-dim": "#c7c6c6",
+                "on-error-container": "#93000a",
+                "error-container": "#ffdad6",
+                "surface-dim": "#dbdad6",
+                "tertiary-fixed": "#e3e2e2",
+                "surface-variant": "#e3e2df",
+                "tertiary": "#5b5c5c",
+                "background": "#F5F5F7",
+                "surface-container": "#efeeea",
+                "on-secondary": "#ffffff",
+                "on-secondary-fixed-variant": "#474649",
+                "on-background": "#1b1c1a",
+                "inverse-surface": "#2f312e",
+                "outline-variant": "#c1c6d6",
+                "surface-container-lowest": "#ffffff",
+                "inverse-on-surface": "#f2f1ed",
+                "error": "#ba1a1a",
+                "secondary": "#5f5e60",
+                "surface-container-high": "#e9e8e4",
+                "on-tertiary": "#ffffff",
+                "on-surface": "#1b1c1a",
+                "primary-fixed-dim": "#abc7ff",
+                "primary-fixed": "#d7e2ff",
+                "on-secondary-container": "#636264",
+                "on-tertiary-fixed": "#1b1c1c",
+                "secondary-container": "#e2dfe1",
+                "on-tertiary-container": "#fdfbfb",
+                "surface-tint": "#005cbb",
+                "on-primary-fixed": "#001b3f",
+                "outline": "#717785"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "xs": "4px",
+                "sm": "12px",
+                "base": "8px",
+                "margin-mobile": "16px",
+                "lg": "48px",
+                "xl": "80px",
+                "gutter": "24px",
+                "md": "24px",
+                "margin-desktop": "64px"
+        },
+        "fontFamily": {
+                "display-lg-mobile": [
+                        "Fraunces"
+                ],
+                "label-sm": [
+                        "Nunito Sans"
+                ],
+                "display-lg": [
+                        "Fraunces"
+                ],
+                "headline-sm": [
+                        "Fraunces"
+                ],
+                "headline-md": [
+                        "Fraunces"
+                ],
+                "body-lg": [
+                        "Nunito Sans"
+                ],
+                "body-md": [
+                        "Nunito Sans"
+                ],
+                "label-md": [
+                        "Nunito Sans"
+                ]
+        },
+        "fontSize": {
+                "display-lg-mobile": [
+                        "36px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "label-sm": [
+                        "12px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "700"
+                        }
+                ],
+                "display-lg": [
+                        "48px",
+                        {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "headline-sm": [
+                        "24px",
+                        {
+                                "lineHeight": "1.3",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-md": [
+                        "32px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.5",
+                                "fontWeight": "400"
+                        }
+                ],
+                "label-md": [
+                        "14px",
+                        {
+                                "lineHeight": "1.4",
+                                "letterSpacing": "0.01em",
+                                "fontWeight": "600"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        body {
+            background-color: #F5F5F7;
+        }
+        
+        /* Global grain overlay */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+            background-blend-mode: multiply;
+            opacity: 0.8;
+            pointer-events: none;
+            z-index: 9999;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .dot-loader span {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: #0071e3;
+            animation: dotWave 1.5s infinite ease-in-out;
+        }
+        .dot-loader span:nth-child(2) { animation-delay: 0.2s; }
+        .dot-loader span:nth-child(3) { animation-delay: 0.4s; }
+
+        @keyframes dotWave {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .tab-panel {
+            transition: opacity 0.4s ease-in-out, transform 0.4s ease-in-out;
+        }
+        .tab-panel.hidden-panel {
+            opacity: 0;
+            transform: translateY(10px);
+            pointer-events: none;
+            position: absolute;
+            visibility: hidden;
+        }
+        .tab-panel.active-panel {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: auto;
+            position: relative;
+            visibility: visible;
+        }
+
+        .asymmetric-tl { border-top-left-radius: 4rem; border-bottom-right-radius: 1rem; border-top-right-radius: 1rem; border-bottom-left-radius: 1rem; }
+        .asymmetric-tr { border-top-right-radius: 4rem; border-bottom-left-radius: 1rem; border-top-left-radius: 1rem; border-bottom-right-radius: 1rem; }
+    </style>
+</head>
+<body class="font-body-md text-on-surface overflow-x-hidden">
+<!-- Navigation Shell -->
+<header class="fixed top-4 right-4 z-50 rounded-full border border-outline-variant bg-surface/70 backdrop-blur-md px-6 py-3 flex items-center justify-between gap-8 shadow-sm">
+<nav class="hidden md:flex items-center gap-8 font-body-md text-body-md">
+<a class="text-on-surface-variant font-bold transition-all duration-300 hover:text-primary hover:bg-primary-container/20 px-3 py-1 rounded-full" href="#home">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 hover:bg-primary-container/20 px-3 py-1 rounded-full" href="#tabs" onclick="switchTab('about')">About Me</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 hover:bg-primary-container/20 px-3 py-1 rounded-full" href="#tabs" onclick="switchTab('portfolio')">Portfolio</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 hover:bg-primary-container/20 px-3 py-1 rounded-full" href="#tabs" onclick="switchTab('contact')">Contact Me</a>
+</nav>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-md text-label-md hover:scale-105 active:scale-95 transition-transform duration-300 shadow-sm hover:shadow-md">
+            Let's Talk
+        </button>
+</header>
+<main class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- Hero Section -->
+<section class="min-h-screen flex flex-col justify-center pt-24 fade-in" id="home">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">冯梓健 · Grit</h2>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-[#1d1d1f] max-w-4xl leading-tight italic">
+                Grit outlasts talent
+            </h1>
+<div class="mt-12 flex items-center gap-4 text-[#777777]">
+<div class="dot-loader flex gap-2">
+<span></span><span></span><span></span>
+</div>
+<span class="font-label-md">Building systems that endure.</span>
+</div>
+</section>
+<!-- Tabs Section -->
+<section class="py-12 scroll-mt-24 min-h-screen" id="tabs">
+<div class="flex flex-col gap-12">
+<!-- Tab Controls -->
+<div class="flex gap-8 border-b border-outline-variant pb-2">
+<button class="font-headline-md text-headline-md text-[#1d1d1f] border-b-2 border-primary pb-2 transition-all hover:text-primary" id="tab-about" onclick="switchTab('about')">About Me</button>
+<button class="font-headline-md text-headline-md text-[#777777] border-b-2 border-transparent pb-2 hover:text-[#1d1d1f] transition-all" id="tab-portfolio" onclick="switchTab('portfolio')">Portfolio</button>
+<button class="font-headline-md text-headline-md text-[#777777] border-b-2 border-transparent pb-2 hover:text-[#1d1d1f] transition-all" id="tab-contact" onclick="switchTab('contact')">Contact Me</button>
+</div>
+<!-- Tab Panels Container -->
+<div class="relative">
+<!-- Panel A: About Me -->
+<div class="tab-panel active-panel w-full" id="panel-about">
+<div class="grid md:grid-cols-2 gap-gutter items-start mb-12">
+<div class="bg-surface-container-low p-10 asymmetric-tl border border-outline-variant shadow-sm hover:shadow-[0_20px_30px_-10px_rgba(0,113,227,0.1)] hover:-translate-y-1 transition-all duration-300">
+<p class="font-body-lg text-body-lg mb-6 leading-relaxed text-[#1d1d1f]">
+                            Based in the intersection of logic and creativity, I specialize in architecting intelligent systems that solve complex human problems. My philosophy is rooted in <strong>Wabi-sabi</strong>—appreciating the evolution of code and the organic growth of ideas.
+                        </p>
+<p class="font-body-md text-body-md text-[#777777] italic">
+                            "The path isn't a straight line; it's a series of intentional movements toward clarity."
+                        </p>
+</div>
+<div class="flex flex-col gap-8 mt-12 md:mt-0">
+<div class="bg-surface-container-low p-8 rounded-xl border-l-4 border-primary hover:-translate-y-1 hover:shadow-md transition-all duration-300 border border-outline-variant">
+<span class="material-symbols-outlined text-primary text-4xl mb-2" data-icon="water_drop">water_drop</span>
+<h4 class="font-headline-md text-headline-md mb-2 text-[#1d1d1f]">Fluid Mindset</h4>
+<p class="text-[#777777]">Adapting to new technologies as easily as water fills a vessel.</p>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl border-l-4 border-primary hover:-translate-y-1 hover:shadow-md transition-all duration-300 border border-outline-variant">
+<span class="material-symbols-outlined text-primary text-4xl mb-2" data-icon="psychology">psychology</span>
+<h4 class="font-headline-md text-headline-md mb-2 text-[#1d1d1f]">Systems Thinking</h4>
+<p class="text-[#777777]">Deconstructing complexity into elegant, maintainable components.</p>
+</div>
+</div>
+</div>
+<div class="grid md:grid-cols-2 gap-gutter">
+<div class="flex flex-col gap-6">
+<h3 class="font-headline-md text-headline-md mb-4 border-b border-outline-variant pb-2 inline-block w-max text-[#1d1d1f]">Professional Experience</h3>
+<div class="flex gap-8 items-start hover:-translate-y-1 transition-transform duration-300">
+<span class="font-headline-md text-primary">2024</span>
+<div class="pb-8 border-l border-outline-variant pl-8 relative">
+<div class="absolute -left-[5px] top-4 w-2 h-2 rounded-full bg-primary"></div>
+<h5 class="font-bold text-body-lg text-[#1d1d1f]">Senior AI Solutions Architect</h5>
+<p class="text-[#777777]">Leading the development of multi-agent cognitive frameworks.</p>
+</div>
+</div>
+<div class="flex gap-8 items-start hover:-translate-y-1 transition-transform duration-300">
+<span class="font-headline-md text-primary">2021</span>
+<div class="pb-8 border-l border-outline-variant pl-8 relative">
+<div class="absolute -left-[5px] top-4 w-2 h-2 rounded-full bg-primary"></div>
+<h5 class="font-bold text-body-lg text-[#1d1d1f]">Quantitative Developer</h5>
+<p class="text-[#777777]">Built high-frequency trading engines with sub-millisecond latency.</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<h3 class="font-headline-md text-headline-md mb-4 border-b border-outline-variant pb-2 inline-block w-max text-[#1d1d1f]">Core Capabilities</h3>
+<div class="p-8 border border-outline-variant rounded-xl bg-surface-container-high hover:-translate-y-1 hover:shadow-md transition-all duration-300">
+<ul class="space-y-3 text-[#1d1d1f] font-body-lg">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">code</span> Python / Rust / C++</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">memory</span> PyTorch / TensorFlow / LLMs</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">architecture</span> Distributed Systems &amp; Domain-Driven Design</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">groups</span> Technical Leadership</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- Panel B: Portfolio -->
+<div class="tab-panel hidden-panel w-full" id="panel-portfolio">
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Card 1 -->
+<div class="group flex flex-col gap-6 hover:-translate-y-2 transition-transform duration-500">
+<div class="aspect-[4/5] bg-surface-container-high asymmetric-tl border border-outline-variant overflow-hidden relative p-12 flex items-center justify-center transition-all duration-500 group-hover:shadow-[0_30px_50px_-20px_rgba(0,113,227,0.2)]">
+<span class="material-symbols-outlined text-[80px] text-primary transition-transform group-hover:scale-110" data-icon="support_agent">support_agent</span>
+</div>
+<div class="px-2">
+<h3 class="font-headline-md text-headline-md mb-2 text-[#1d1d1f]">Intelligent Customer Agent</h3>
+<p class="text-[#777777] mb-4">A multi-modal LLM agent designed for empathic and accurate automated support handling.</p>
+<div class="flex flex-wrap gap-2">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-bold border border-primary/20">NLP</span>
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-bold border border-primary/20">Python</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group flex flex-col gap-6 md:mt-16 hover:-translate-y-2 transition-transform duration-500">
+<div class="aspect-[4/5] bg-surface-container-low asymmetric-tr border border-outline-variant overflow-hidden relative p-12 flex items-center justify-center transition-all duration-500 group-hover:shadow-[0_30px_50px_-20px_rgba(0,113,227,0.2)]">
+<span class="material-symbols-outlined text-[80px] text-primary transition-transform group-hover:scale-110" data-icon="travel_explore">travel_explore</span>
+</div>
+<div class="px-2">
+<h3 class="font-headline-md text-headline-md mb-2 text-[#1d1d1f]">Trip Planning Agent</h3>
+<p class="text-[#777777] mb-4">Dynamic itinerary generation using real-time API orchestration and user preference mapping.</p>
+<div class="flex flex-wrap gap-2">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-bold border border-primary/20">APIs</span>
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-bold border border-primary/20">Agentic UI</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group flex flex-col gap-6 lg:mt-32 hover:-translate-y-2 transition-transform duration-500">
+<div class="aspect-[4/5] bg-surface-container-highest asymmetric-tl border border-outline-variant overflow-hidden relative p-12 flex items-center justify-center transition-all duration-500 group-hover:shadow-[0_30px_50px_-20px_rgba(0,113,227,0.2)]">
+<span class="material-symbols-outlined text-[80px] text-primary transition-transform group-hover:scale-110" data-icon="monitoring">monitoring</span>
+</div>
+<div class="px-2">
+<h3 class="font-headline-md text-headline-md mb-2 text-[#1d1d1f]">Quantitative Trading</h3>
+<p class="text-[#777777] mb-4">Automated engine for crypto-asset arbitration with real-time risk assessment modules.</p>
+<div class="flex flex-wrap gap-2">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-bold border border-primary/20">Rust</span>
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-bold border border-primary/20">FinTech</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Panel C: Contact Me -->
+<div class="tab-panel hidden-panel w-full" id="panel-contact">
+<div class="flex flex-col items-center text-center w-full">
+<div class="bg-surface-container-high p-16 rounded-[3rem] w-full max-w-2xl border border-outline-variant relative overflow-hidden group hover:shadow-[0_30px_60px_-15px_rgba(0,113,227,0.1)] transition-shadow duration-500">
+<span class="material-symbols-outlined text-primary text-6xl mb-6 relative z-10" data-icon="mail">mail</span>
+<h2 class="font-display-lg text-headline-lg-mobile md:text-headline-lg mb-6 relative z-10 text-[#1d1d1f]">Let's create something enduring.</h2>
+<p class="font-body-lg text-body-lg text-[#777777] mb-12 max-w-md mx-auto relative z-10">
+                        Currently open to collaborations on AI safety, agentic frameworks, and system design.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-6 justify-center relative z-10">
+<a class="inline-flex items-center justify-center gap-3 bg-primary text-on-primary px-8 py-4 rounded-full font-headline-md hover:shadow-[0_15px_30px_-5px_rgba(0,113,227,0.3)] transition-all transform hover:-translate-y-1 hover:scale-105" href="mailto:hello@grit.com">
+<span class="material-symbols-outlined">email</span> Email Me
+                    </a>
+<button class="inline-flex items-center justify-center gap-3 bg-surface border border-primary text-primary px-8 py-4 rounded-full font-headline-md hover:bg-primary/5 transition-all transform hover:-translate-y-1 hover:scale-105">
+<span class="material-symbols-outlined">forum</span> WeChat
+                    </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto border-t border-outline-variant/50 relative z-10">
+<p class="font-label-md text-label-md text-[#777777] mb-4 md:mb-0">
+            © 2024 Feng Zijian (冯梓健). Grit outlasts talent.
+        </p>
+<div class="flex gap-8">
+<a class="font-label-md text-label-md text-[#777777] hover:text-primary transition-colors" href="#">GitHub</a>
+<a class="font-label-md text-label-md text-[#777777] hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="font-label-md text-label-md text-[#777777] hover:text-primary transition-colors" href="#">Email</a>
+</div>
+</footer>
+<script>
+        function switchTab(tabId) {
+            // Get all panels and tabs
+            const panels = document.querySelectorAll('.tab-panel');
+            const tabs = document.querySelectorAll('[id^="tab-"]');
+            
+            // Hide all panels
+            panels.forEach(p => {
+                p.classList.remove('active-panel');
+                p.classList.add('hidden-panel');
+            });
+            
+            // Reset all tabs styling
+            tabs.forEach(t => {
+                t.classList.remove('text-[#1d1d1f]', 'border-primary');
+                t.classList.add('text-[#777777]', 'border-transparent');
+            });
+
+            // Show selected panel with a slight delay to allow smooth transition
+            setTimeout(() => {
+                const selectedPanel = document.getElementById('panel-' + tabId);
+                if (selectedPanel) {
+                    selectedPanel.classList.remove('hidden-panel');
+                    selectedPanel.classList.add('active-panel');
+                }
+            }, 50);
+            
+            // Style active tab
+            const activeTab = document.getElementById('tab-' + tabId);
+            if (activeTab) {
+                activeTab.classList.remove('text-[#777777]', 'border-transparent');
+                activeTab.classList.add('text-[#1d1d1f]', 'border-primary');
+            }
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const targetId = this.getAttribute('href');
+                if (targetId.startsWith('#') && targetId.length > 1) {
+                    e.preventDefault();
+                    document.querySelector(targetId).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body></html>

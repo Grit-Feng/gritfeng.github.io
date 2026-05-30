@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=390, initial-scale=1.0" name="viewport"/>
+<title>Feng Zijian | Portfolio</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,800&amp;family=Nunito+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "secondary-fixed": "#e4e2e4",
+                "tertiary-container": "#747474",
+                "inverse-primary": "#abc7ff",
+                "primary": "#0059b5",
+                "surface-container-highest": "#e3e2df",
+                "on-primary-fixed-variant": "#00458f",
+                "on-tertiary-fixed-variant": "#464747",
+                "on-primary": "#ffffff",
+                "surface-container-low": "#f4f4f0",
+                "surface-bright": "#F5F5F7",
+                "on-surface-variant": "#414753",
+                "on-error": "#ffffff",
+                "primary-container": "#0071e3",
+                "on-primary-container": "#fcfbff",
+                "on-secondary-fixed": "#1b1b1d",
+                "secondary-fixed-dim": "#c8c6c8",
+                "surface": "#F5F5F7",
+                "tertiary-fixed-dim": "#c7c6c6",
+                "on-error-container": "#93000a",
+                "error-container": "#ffdad6",
+                "surface-dim": "#dbdad6",
+                "tertiary-fixed": "#e3e2e2",
+                "surface-variant": "#e3e2df",
+                "tertiary": "#5b5c5c",
+                "background": "#F5F5F7",
+                "surface-container": "#efeeea",
+                "on-secondary": "#ffffff",
+                "on-secondary-fixed-variant": "#474649",
+                "on-background": "#1b1c1a",
+                "inverse-surface": "#2f312e",
+                "outline-variant": "#c1c6d6",
+                "surface-container-lowest": "#ffffff",
+                "inverse-on-surface": "#f2f1ed",
+                "error": "#ba1a1a",
+                "secondary": "#5f5e60",
+                "surface-container-high": "#e9e8e4",
+                "on-tertiary": "#ffffff",
+                "on-surface": "#1b1c1a",
+                "primary-fixed-dim": "#abc7ff",
+                "primary-fixed": "#d7e2ff",
+                "on-secondary-container": "#636264",
+                "on-tertiary-fixed": "#1b1c1c",
+                "secondary-container": "#e2dfe1",
+                "on-tertiary-container": "#fdfbfb",
+                "surface-tint": "#005cbb",
+                "on-primary-fixed": "#001b3f",
+                "outline": "#717785"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "xs": "4px",
+                "sm": "12px",
+                "base": "8px",
+                "margin-mobile": "16px",
+                "lg": "48px",
+                "xl": "80px",
+                "gutter": "24px",
+                "md": "24px",
+                "margin-desktop": "64px"
+        },
+        "fontFamily": {
+                "display-lg-mobile": [
+                        "Fraunces"
+                ],
+                "label-sm": [
+                        "Nunito Sans"
+                ],
+                "display-lg": [
+                        "Fraunces"
+                ],
+                "headline-sm": [
+                        "Fraunces"
+                ],
+                "headline-md": [
+                        "Fraunces"
+                ],
+                "body-lg": [
+                        "Nunito Sans"
+                ],
+                "body-md": [
+                        "Nunito Sans"
+                ],
+                "label-md": [
+                        "Nunito Sans"
+                ]
+        },
+        "fontSize": {
+                "display-lg-mobile": [
+                        "36px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "label-sm": [
+                        "12px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "700"
+                        }
+                ],
+                "display-lg": [
+                        "48px",
+                        {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "headline-sm": [
+                        "24px",
+                        {
+                                "lineHeight": "1.3",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-md": [
+                        "32px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.5",
+                                "fontWeight": "400"
+                        }
+                ],
+                "label-md": [
+                        "14px",
+                        {
+                                "lineHeight": "1.4",
+                                "letterSpacing": "0.01em",
+                                "fontWeight": "600"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        body {
+            background-color: #F5F5F7;
+            color: #1D1D1F;
+            overflow-x: hidden;
+            width: 390px;
+            margin: 0 auto;
+            position: relative;
+        }
+        .grain-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.04;
+            background-image: url("https://www.transparenttextures.com/patterns/p6.png");
+        }
+        .asymmetric-card-1 { border-radius: 4rem 1rem 1rem 1rem; }
+        .asymmetric-card-2 { border-radius: 1rem 4rem 1rem 1rem; }
+        .asymmetric-card-3 { border-radius: 1rem 1rem 4rem 1rem; }
+        
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .active-tab-glow {
+            box-shadow: 0 10px 20px -5px rgba(0, 113, 227, 0.2);
+        }
+
+        .tab-panel {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+        }
+
+        .tab-panel.active {
+            display: block;
+            opacity: 1;
+        }
+
+        /* Dot Wave Loading Animation */
+        .dot-wave {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+        }
+        .dot-wave .dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background-color: #0071E3;
+            animation: dot-wave 1.5s infinite ease-in-out both;
+        }
+        .dot-wave .dot:nth-child(1) { animation-delay: -0.32s; }
+        .dot-wave .dot:nth-child(2) { animation-delay: -0.16s; }
+        @keyframes dot-wave {
+            0%, 80%, 100% { transform: scale(0); }
+            40% { transform: scale(1); }
+        }
+
+        /* Loading Overlay */
+        #loading-overlay {
+            position: fixed;
+            inset: 0;
+            background-color: #F5F5F7;
+            z-index: 99999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.5s ease-out;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background">
+<div class="grain-overlay"></div>
+<!-- Loading Overlay -->
+<div id="loading-overlay" style="opacity: 0; display: none;">
+<div class="dot-wave">
+<div class="dot"></div>
+<div class="dot"></div>
+<div class="dot"></div>
+</div>
+</div>
+<!-- Navigation Shell: TopAppBar (Mobile Context) -->
+<nav class="fixed top-4 right-4 z-[100] rounded-full border-2 border-[#E5E5E7] bg-surface/70 backdrop-blur-md flex items-center justify-between px-6 py-3 gap-8 shadow-sm">
+<span class="font-headline-md text-headline-md text-[#1D1D1F] hidden">冯梓健</span>
+<button class="flex items-center gap-2 scale-95 active:scale-90 transition-transform" id="menu-toggle">
+<span class="material-symbols-outlined text-[#0071E3] text-[24px]">menu</span>
+<span class="font-label-md text-label-md text-[#0071E3] font-bold">MENU</span>
+</button>
+</nav>
+<!-- Mobile Menu Overlay -->
+<div class="fixed inset-0 bg-surface/95 backdrop-blur-xl z-[90] hidden flex flex-col items-center justify-center gap-8 asymmetric-card-1" id="mobile-menu">
+<a class="font-headline-lg text-headline-lg text-[#0071E3] active:scale-90 transition-transform" href="#" onclick="switchTab('about')">Home / About</a>
+<a class="font-headline-lg text-headline-lg text-[#777777] active:scale-90 transition-transform" href="#" onclick="switchTab('portfolio')">Portfolio</a>
+<a class="font-headline-lg text-headline-lg text-[#777777] active:scale-90 transition-transform" href="#" onclick="switchTab('contact')">Contact Me</a>
+<button class="mt-12 rounded-full border-2 border-[#E5E5E7] p-4" id="menu-close">
+<span class="material-symbols-outlined text-[#1D1D1F]">close</span>
+</button>
+</div>
+<!-- Hero Section -->
+<section class="relative pt-24 pb-12 px-[5vw] overflow-hidden">
+<div class="flex flex-col gap-4 relative z-10">
+<p class="font-label-md text-label-md text-[#777777] uppercase tracking-widest">Digital Architect</p>
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-[#1D1D1F] leading-none">Grit<br/>outlasts<br/><span class="text-[#0071E3] italic">talent.</span></h1>
+<div class="mt-4 flex items-center gap-4">
+<div class="w-12 h-[2px] bg-[#E5E5E7]"></div>
+<span class="font-headline-md text-[24px] text-[#1D1D1F]">冯梓健</span>
+</div>
+</div>
+<!-- Tab Switcher -->
+<div class="mt-12 flex bg-surface-container rounded-full p-1 border border-[#E5E5E7] overflow-x-auto hide-scrollbar">
+<button class="flex-none px-6 py-3 rounded-full font-label-md text-label-md text-[#0071E3] bg-surface active-tab-glow font-bold transition-all tab-btn" data-tab="about">About Me</button>
+<button class="flex-none px-6 py-3 rounded-full font-label-md text-label-md text-[#777777] transition-all tab-btn" data-tab="portfolio">Portfolio</button>
+<button class="flex-none px-6 py-3 rounded-full font-label-md text-label-md text-[#777777] transition-all tab-btn" data-tab="contact">Contact Me</button>
+</div>
+</section>
+<!-- Main Content Panels -->
+<main class="px-[5vw] pb-24 space-y-8">
+<!-- Active Panel (About Me) -->
+<div class="tab-panel active space-y-8" id="tab-about">
+<!-- Asymmetric Intro Card -->
+<div class="asymmetric-card-1 bg-surface-container-low border border-[#E5E5E7] p-8 relative overflow-hidden group">
+<div class="relative z-10 flex flex-col gap-4">
+<span class="material-symbols-outlined text-[#1D1D1F] text-[32px]">self_improvement</span>
+<h3 class="font-headline-md text-headline-md text-[#1D1D1F]">The Philosophy</h3>
+<p class="font-body-md text-body-md text-[#777777]">I believe in building digital experiences that feel terrestrial and permanent. Like stones in a river, great design should feel inevitable yet organic.</p>
+</div>
+</div>
+<!-- Experience Card -->
+<div class="asymmetric-card-2 bg-white border border-[#E5E5E7] p-8 relative group">
+<div class="relative z-10 flex flex-col gap-6">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-[#777777] text-[32px]">architecture</span>
+<span class="font-label-md text-label-md text-[#777777] px-3 py-1 bg-surface-variant rounded-full">08 Years</span>
+</div>
+<div class="space-y-4">
+<div class="border-b border-[#E5E5E7] pb-4">
+<p class="font-label-md text-label-md text-[#777777] uppercase">Product Design</p>
+<p class="font-headline-md text-[20px] text-[#1D1D1F]">Human-Centric Ecosystems</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-[#777777] uppercase">Development</p>
+<p class="font-headline-md text-[20px] text-[#1D1D1F]">Resilient Frontend Craft</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Personal Mantra Card -->
+<div class="asymmetric-card-3 bg-[#0071E3] text-white p-8 relative overflow-hidden">
+<div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: radial-gradient(circle at 2px 2px, #ffffff 1px, transparent 0); background-size: 24px 24px;"></div>
+<div class="relative z-10 space-y-4">
+<span class="material-symbols-outlined text-white text-[40px]" style="font-variation-settings: 'FILL' 1;">eco</span>
+<p class="font-headline-md text-headline-md italic leading-tight">"Wabi-sabi is the acceptance of transience and imperfection."</p>
+<p class="font-body-md text-body-md opacity-80">— My Design North Star</p>
+</div>
+</div>
+</div>
+<!-- Portfolio Panel -->
+<div class="tab-panel space-y-8" id="tab-portfolio">
+<div class="asymmetric-card-2 bg-surface border border-[#E5E5E7] p-8">
+<h3 class="font-headline-md text-headline-md text-[#1D1D1F] mb-4">Selected Works</h3>
+<div class="space-y-6">
+<div class="bg-surface-container rounded-2xl h-48 flex items-center justify-center relative overflow-hidden group">
+<span class="material-symbols-outlined text-[#777777] text-[48px] group-hover:scale-110 transition-transform">image</span>
+<p class="absolute bottom-4 left-4 font-label-md text-[#1D1D1F] font-bold">Project Alpha</p>
+</div>
+<div class="bg-surface-container rounded-2xl h-48 flex items-center justify-center relative overflow-hidden group">
+<span class="material-symbols-outlined text-[#777777] text-[48px] group-hover:scale-110 transition-transform">image</span>
+<p class="absolute bottom-4 left-4 font-label-md text-[#1D1D1F] font-bold">Project Beta</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Contact Panel -->
+<div class="tab-panel space-y-8" id="tab-contact">
+<div class="asymmetric-card-1 bg-surface-container-low border border-[#E5E5E7] p-8">
+<span class="material-symbols-outlined text-[#0071E3] text-[32px] mb-4">mail</span>
+<h3 class="font-headline-md text-headline-md text-[#1D1D1F] mb-4">Get in Touch</h3>
+<p class="font-body-md text-[#777777] mb-8">Open for collaborations and interesting conversations.</p>
+<form class="space-y-4">
+<input class="w-full bg-surface border-[#E5E5E7] rounded-xl focus:border-[#0071E3] focus:ring-[#0071E3] px-4 py-3 font-body-md" placeholder="Name" type="text"/>
+<input class="w-full bg-surface border-[#E5E5E7] rounded-xl focus:border-[#0071E3] focus:ring-[#0071E3] px-4 py-3 font-body-md" placeholder="Email" type="email"/>
+<textarea class="w-full bg-surface border-[#E5E5E7] rounded-xl focus:border-[#0071E3] focus:ring-[#0071E3] px-4 py-3 font-body-md" placeholder="Message" rows="4"></textarea>
+<button class="w-full bg-[#0071E3] text-white py-3 rounded-full font-label-md font-bold mt-4 hover:bg-opacity-90 transition-colors" type="button">Send Message</button>
+</form>
+</div>
+</div>
+</main>
+<!-- Footer Component -->
+<footer class="w-full py-12 px-[5vw] flex flex-col items-center gap-8 bg-transparent">
+<div class="w-full h-[1px] bg-[#E5E5E7]"></div>
+<div class="flex flex-col items-center gap-4 text-center">
+<p class="font-headline-md text-headline-md text-[#1D1D1F]">冯梓健</p>
+<p class="font-label-md text-label-md text-[#777777] max-w-[250px]">© 2024 Feng Zijian (冯梓健). Grit outlasts talent.</p>
+</div>
+<div class="flex gap-6">
+<a class="font-label-md text-label-md text-[#777777] hover:text-[#0071E3] transition-colors opacity-80 hover:opacity-100" href="#">GitHub</a>
+<a class="font-label-md text-label-md text-[#777777] hover:text-[#0071E3] transition-colors opacity-80 hover:opacity-100" href="#">LinkedIn</a>
+<a class="font-label-md text-label-md text-[#777777] hover:text-[#0071E3] transition-colors opacity-80 hover:opacity-100" href="#">Email</a>
+</div>
+</footer>
+<!-- Scripts for Interactions -->
+<script>
+        // Loading Screen
+        window.addEventListener('load', () => {
+            const overlay = document.getElementById('loading-overlay');
+            setTimeout(() => {
+                overlay.style.opacity = '0';
+                setTimeout(() => {
+                    overlay.style.display = 'none';
+                }, 500);
+            }, 800); // minimum display time
+        });
+
+        // Menu Toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const menuClose = document.getElementById('menu-close');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        });
+
+        menuClose.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        });
+
+        // Tab Switching Logic
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const tabPanels = document.querySelectorAll('.tab-panel');
+
+        function switchTab(tabId) {
+            // Update buttons
+            tabBtns.forEach(btn => {
+                if (btn.dataset.tab === tabId) {
+                    btn.className = `flex-none px-6 py-3 rounded-full font-label-md text-label-md text-[#0071E3] bg-surface active-tab-glow font-bold transition-all tab-btn`;
+                } else {
+                    btn.className = `flex-none px-6 py-3 rounded-full font-label-md text-label-md text-[#777777] transition-all tab-btn`;
+                }
+            });
+
+            // Update panels
+            tabPanels.forEach(panel => {
+                panel.classList.remove('active');
+                if (panel.id === `tab-${tabId}`) {
+                    // Small delay for fade effect
+                    setTimeout(() => {
+                        panel.classList.add('active');
+                    }, 50);
+                }
+            });
+
+            // Close mobile menu if open
+            mobileMenu.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+        });
+    </script>
+</body></html>
